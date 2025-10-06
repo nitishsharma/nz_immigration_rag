@@ -1,0 +1,15 @@
+requests==2.26.0
+flask
+langchain
+langchain-core
+langchain-community
+pandas
+pyOpenSSL
+openpyxl
+openai
+pypdf
+rapidocr-onnxruntime
+faiss-cpu
+langchain-openai
+tiktoken
+flask-cors
